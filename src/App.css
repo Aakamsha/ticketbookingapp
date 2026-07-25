@@ -1,0 +1,31 @@
+.container{
+    display:flex;
+    justify-content:center;
+    margin-top:40px;
+}
+
+.column{
+    width:30%;
+    padding:20px;
+    border-left:3px solid green;
+}
+
+.column:first-child{
+    border-left:none;
+}
+
+h1{
+    text-align:center;
+}
+
+h2{
+    margin-bottom:5px;
+}
+
+h5{
+    margin-top:0;
+}
+
+p{
+    font-size:14px;
+}
